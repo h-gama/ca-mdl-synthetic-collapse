@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software or experimental framework, please cite it as below."
+title: "Core-Anchored Minimum Description Length (CA-MDL): Bounding Recursive Distributional Collapse and Minority Tail Erosion"
+authors:
+  - family-names: "de Almeida Gama"
+    given-names: "Helena"
+    affiliation: "Felician University"
+date-released: 2026-12-08
+url: "https://github.com/h-gama/ca-mdl-synthetic-collapse"
